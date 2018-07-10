@@ -33,4 +33,19 @@ Welcome to the webengineering wiki!
    </li>
   <ul>
  </li>
+ <li>task5#应用构建<br/>
+   <ul>
+     <li><a href="https://github.com/yyyhub/webengineering/wiki/web%E6%9E%B6%E6%9E%84">应用架构图</a></li>
+     <li><a https://github.com/yyyhub/webengineering/wiki/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84">架构说明</a></li>
+   </ul>
+ </li>
+ <li>task6#应用设计建模<br/>
+   <ul>
+     <li><a href="https://github.com/yyyhub/webengineering/wiki/%E6%B3%A8%E5%86%8C%E7%99%BB%E9%99%86%E9%83%A8%E5%88%86%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1">注册登陆部分应用设计</a></li>
+     <li><a href="https://github.com/yyyhub/webengineering/wiki/%E5%AD%A6%E7%94%9F%E6%A8%A1%E5%9D%97%E9%83%A8%E5%88%86%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1">学生模块部分应用设计</a></li>
+     <li><a href="https://github.com/yyyhub/webengineering/wiki/%E6%95%99%E5%B8%88%E6%A8%A1%E5%9D%97%E9%83%A8%E5%88%86%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1">教师模块部分应用设计</a></li>
+   </ul>
+ </li>
+ <li><a href="https://github.com/yyyhub/webengineering/project">task7#项目功能实现</a></li>
+ <li><a href="https://github.com/yyyhub/webengineering/wiki/web%E6%B5%8B%E8%AF%95">task8#web测试</a></li>
 </ul>
