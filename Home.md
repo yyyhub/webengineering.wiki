@@ -46,6 +46,6 @@ Welcome to the webengineering wiki!
      <li><a href="https://github.com/yyyhub/webengineering/wiki/%E6%95%99%E5%B8%88%E6%A8%A1%E5%9D%97%E9%83%A8%E5%88%86%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1">教师模块部分应用设计</a></li>
    </ul>
  </li>
- <li><a href="https://github.com/yyyhub/webengineering/project">task7#项目功能实现</a></li>
+ <li><a href="https://github.com/yyyhub/webengineering/tree/master/project">task7#项目功能实现</a></li>
  <li><a href="https://github.com/yyyhub/webengineering/wiki/web%E6%B5%8B%E8%AF%95">task8#web测试</a></li>
 </ul>
